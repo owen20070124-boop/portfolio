@@ -5,13 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>歐陽聖｜臺科大資工大二・尋找大學部專題指導教授</title>
   <meta name="description" content="歐陽聖，國立臺灣科技大學資訊工程系二年級。機器人競賽、嵌入式系統與 5G 邊緣運算作品集。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="歐陽聖｜臺科大資工大二・尋找大學部專題指導教授">
+  <meta property="og:description" content="國立臺灣科技大學資訊工程系二年級。全國技能競賽機器人全國第一、IEYI 世界青少年發明展銀牌、2 件專利與 5G 車路協作邊緣運算作品集。">
+  <meta property="og:url" content="https://owen20070124-boop.github.io/portfolio/">
+  <meta property="og:image" content="https://owen20070124-boop.github.io/portfolio/assets/photo-heping.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="stylesheet" href="style.css?v=12">
   <script>
-    // "js" lets content start hidden for scroll animations; "intro-on" shows the opening screen on every load
-    document.documentElement.classList.add("js", "intro-on");
+    // Apply saved theme immediately; skip intro & scroll-hide if the user prefers reduced motion
+    (function () {
+      var root = document.documentElement;
+      try {
+        if (localStorage.getItem("portfolio-theme") === "classic") {
+          root.setAttribute("data-theme", "classic");
+        }
+      } catch (e) {}
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reduce) {
+        root.classList.add("js", "intro-on");
+      }
+    })();
   </script>
 </head>
 <body>
@@ -27,6 +46,7 @@
     </div>
     <div class="intro-bar"><span></span></div>
     <p class="intro-status"><span class="intro-state">LOADING</span><span class="intro-pct">000%</span></p>
+    <p class="intro-skip">點擊任意處或按任意鍵略過</p>
   </div>
   <ul class="intro-log">
     <li><b>[ OK ]</b> robotics.module</li>
@@ -41,6 +61,10 @@
   // Click or any key skips straight to the page.
   (function () {
     var root = document.documentElement, intro = document.querySelector(".intro");
+    if (!root.classList.contains("intro-on")) {
+      if (intro && intro.parentNode) intro.parentNode.removeChild(intro);
+      return;
+    }
     var nameEl = intro.querySelector(".intro-name"), target = nameEl.getAttribute("data-text").split("");
     var bar = intro.querySelector(".intro-bar span"), pct = intro.querySelector(".intro-pct"), state = intro.querySelector(".intro-state");
     var pool = "01<>/#%&*+=?ABCDEFX歐陽聖";  // only glyphs the page already loads, so no extra font downloads
@@ -80,13 +104,19 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="#top"><strong>歐陽聖</strong><span>臺科大資工・大二</span></a>
-    <nav class="nav" aria-label="主要導覽">
-      <a href="#projects">作品</a>
-      <a href="#journey">經歷</a>
-      <a href="#awards">獲獎</a>
-      <a href="#news">報導</a>
-      <a href="#contact">聯絡</a>
-    </nav>
+    <div class="header-right">
+      <nav class="nav" aria-label="主要導覽">
+        <a href="#projects">作品</a>
+        <a href="#journey">經歷</a>
+        <a href="#awards">獲獎</a>
+        <a href="#news">報導</a>
+        <a href="#contact">聯絡</a>
+      </nav>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="切換為深藍學術配色" title="切換配色主題">
+        <span class="theme-dot" aria-hidden="true"></span>
+        <span class="theme-label">深藍配色</span>
+      </button>
+    </div>
   </div>
   <div class="progress" aria-hidden="true"><span></span></div>
 </header>
@@ -109,6 +139,10 @@
         <div class="actions">
           <a class="btn btn-primary" href="#projects">看作品 <span aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href="#contact">聯絡方式</a>
+          <a class="btn btn-ghost" href="https://github.com/owen20070124-boop" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.38-3.88-1.38-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.79 1.06.79 2.14v3.17c0 .31.2.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+            GitHub
+          </a>
         </div>
       </div>
 
@@ -246,7 +280,10 @@
       <div class="project-grid">
         <!-- 藥盒 -->
         <article class="project card">
-          <video class="clip" src="assets/pillbox.webm" poster="assets/pillbox-clip.jpg" autoplay muted loop playsinline aria-label="以 RFID 磁扣感應後，智慧藥盒出藥口送出藥物的影片"></video>
+          <video class="clip" poster="assets/pillbox-clip.jpg" autoplay muted loop playsinline aria-label="以 RFID 磁扣感應後，智慧藥盒出藥口送出藥物的影片">
+            <source src="assets/pillbox.webm" type="video/webm">
+            <source src="assets/pillbox.mp4" type="video/mp4">
+          </video>
           <div class="card-body">
             <p class="tags"><span>ESP32</span><span>LINE Bot</span><span>2025</span></p>
             <h3>多功能智慧藥盒</h3>
@@ -258,7 +295,10 @@
 
         <!-- 機器人 -->
         <article class="project card">
-          <video class="clip" src="assets/robot.webm" poster="assets/robot-clip.jpg" autoplay muted loop playsinline aria-label="競賽機器人在迷宮場地中自主移動的影片"></video>
+          <video class="clip" poster="assets/robot-clip.jpg" autoplay muted loop playsinline aria-label="競賽機器人在迷宮場地中自主移動的影片">
+            <source src="assets/robot.webm" type="video/webm">
+            <source src="assets/robot.mp4" type="video/mp4">
+          </video>
           <div class="card-body">
             <p class="tags"><span>myRIO</span><span>LabVIEW</span><span>2024</span></p>
             <h3>競賽機器人</h3>
@@ -350,19 +390,19 @@
         <span class="range">新聞與影片</span>
       </div>
       <div class="news-grid">
-        <a class="news" href="https://www.youtube.com/watch?v=LtnADWoHQ9M" target="_blank" rel="noopener">
+        <a class="news" href="https://www.youtube.com/watch?v=LtnADWoHQ9M" target="_blank" rel="noopener noreferrer">
           <span class="news-meta"><span class="news-src">中嘉新聞・影片</span><span class="news-date">2024.08</span></span>
           <strong>基隆商工雙科聯手 勇奪全國技能競賽機器人職種金牌</strong>
           <span class="news-note">第 54 屆全國技能競賽機器人職類全國第一的報導。</span>
           <span class="news-go">觀看影片 <span aria-hidden="true">→</span></span>
         </a>
-        <a class="news" href="https://news.ltn.com.tw/news/life/breakingnews/4636032" target="_blank" rel="noopener">
+        <a class="news" href="https://news.ltn.com.tw/news/life/breakingnews/4636032" target="_blank" rel="noopener noreferrer">
           <span class="news-meta"><span class="news-src">自由時報</span><span class="news-date">2024.04</span></span>
           <strong>北區技能競賽 基隆商工學生晉級全國賽</strong>
           <span class="news-note">第 54 屆北區分區賽獲第二名，報導中介紹機器人的迷宮、影像辨識與夾取任務。</span>
           <span class="news-go">閱讀報導 <span aria-hidden="true">→</span></span>
         </a>
-        <a class="news" href="https://www.youtube.com/watch?v=_kHR5J7ZXjk" target="_blank" rel="noopener">
+        <a class="news" href="https://www.youtube.com/watch?v=_kHR5J7ZXjk" target="_blank" rel="noopener noreferrer">
           <span class="news-meta"><span class="news-src">公民記者作品・影片</span><span class="news-date">2024.05</span></span>
           <strong>和平島軍事雷達站變身自然減碳餐廳</strong>
           <span class="news-note">完成媒體識讀培力課程後，以公民記者身分為家鄉和平島製作的新聞。</span>
@@ -441,7 +481,13 @@
     <div class="wrap contact-inner">
       <h2>聯絡</h2>
       <p>如果老師的實驗室有適合大學部專題的機會，很希望能當面向您請教。</p>
-      <a class="email" href="mailto:B11430237@mail.ntust.edu.tw">B11430237@mail.ntust.edu.tw</a>
+      <div class="contact-links">
+        <a class="email" href="mailto:B11430237@mail.ntust.edu.tw">B11430237@mail.ntust.edu.tw</a>
+        <a class="contact-gh" href="https://github.com/owen20070124-boop" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.38-3.88-1.38-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.79 1.06.79 2.14v3.17c0 .31.2.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+          github.com/owen20070124-boop
+        </a>
+      </div>
     </div>
   </section>
 
@@ -456,6 +502,26 @@
 </a>
 
 <script>
+  // Theme switcher: toggles between default glass gradient and classic academic navy.
+  (function () {
+    var btn = document.getElementById("theme-toggle");
+    if (!btn) return;
+    var label = btn.querySelector(".theme-label");
+    function sync() {
+      var classic = document.documentElement.getAttribute("data-theme") === "classic";
+      label.textContent = classic ? "漸層配色" : "深藍配色";
+      btn.setAttribute("aria-label", classic ? "切換為紫粉漸層配色" : "切換為深藍學術配色");
+    }
+    sync();
+    btn.addEventListener("click", function () {
+      var nextClassic = document.documentElement.getAttribute("data-theme") !== "classic";
+      if (nextClassic) document.documentElement.setAttribute("data-theme", "classic");
+      else document.documentElement.removeAttribute("data-theme");
+      try { localStorage.setItem("portfolio-theme", nextClassic ? "classic" : "glass"); } catch (e) {}
+      sync();
+    });
+  })();
+
   // Clips autoplay muted and loop; pause them while off screen to save battery.
   (function () {
     var clips = document.querySelectorAll("video.clip");
@@ -508,19 +574,22 @@
     document.querySelectorAll(".timeline").forEach(function (el) { watch(el, reveal(el)); });
 
     // numbers count up; the chart's values start together with their bars
-    document.querySelectorAll("[data-count]").forEach(function (el) {
-      el.textContent = (0).toFixed((el.getAttribute("data-count").split(".")[1] || "").length) + (el.getAttribute("data-suffix") || "");
-      // start as soon as any part is on screen, so a visitor never sees the placeholder 0
-      if (!el.closest(".chart")) watch(el, function () {
-        // under the opening screen: wait until it has slid away
-        if (document.documentElement.classList.contains("intro-on") && !el.getAttribute("data-delay")) el.setAttribute("data-delay", "2100");
-        countUp(el);
-      }, 1);
-    });
+    var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduceMotion) {
+      document.querySelectorAll("[data-count]").forEach(function (el) {
+        el.textContent = (0).toFixed((el.getAttribute("data-count").split(".")[1] || "").length) + (el.getAttribute("data-suffix") || "");
+        // start as soon as any part is on screen, so a visitor never sees the placeholder 0
+        if (!el.closest(".chart")) watch(el, function () {
+          // under the opening screen: wait until it has slid away
+          if (document.documentElement.classList.contains("intro-on") && !el.getAttribute("data-delay")) el.setAttribute("data-delay", "2100");
+          countUp(el);
+        }, 1);
+      });
+    }
     document.querySelectorAll(".chart").forEach(function (chart) {
       watch(chart, function () {
         chart.classList.add("is-visible");
-        chart.querySelectorAll("[data-count]").forEach(countUp);
+        if (!reduceMotion) chart.querySelectorAll("[data-count]").forEach(countUp);
       });
     });
 
