@@ -558,13 +558,3 @@ html:not([data-theme="classic"]).js .timeline li.is-visible::before { transform:
 [data-theme="classic"] .intro-log { color: var(--muted); }
 [data-theme="classic"] .intro.is-granted .intro-state,
 [data-theme="classic"] .intro-log b { color: var(--navy); }
-
-/* 系統開啟「減少動態效果」時停用持續動畫與捲動隱藏 */
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .blobs span, .intro-grid div, .intro-scan { animation: none !important; }
-  .js .featured, .js .project-grid .card, .js .more li, .js .interest, .js .news,
-  .js .gallery figure, .js .timeline li, .js .award-group, .js .skill {
-    opacity: 1 !important; transform: none !important; transition: none !important;
-  }
-}

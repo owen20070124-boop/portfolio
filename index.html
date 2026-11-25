@@ -16,9 +16,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
   <script>
-    // Apply saved theme immediately; skip intro & scroll-hide if the user prefers reduced motion
+    // Apply saved theme immediately; "js" enables scroll animations and "intro-on" plays the opening screen on every load
     (function () {
       var root = document.documentElement;
       try {
@@ -26,10 +26,7 @@
           root.setAttribute("data-theme", "classic");
         }
       } catch (e) {}
-      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      if (!reduce) {
-        root.classList.add("js", "intro-on");
-      }
+      root.classList.add("js", "intro-on");
     })();
   </script>
 </head>
@@ -61,10 +58,6 @@
   // Click or any key skips straight to the page.
   (function () {
     var root = document.documentElement, intro = document.querySelector(".intro");
-    if (!root.classList.contains("intro-on")) {
-      if (intro && intro.parentNode) intro.parentNode.removeChild(intro);
-      return;
-    }
     var nameEl = intro.querySelector(".intro-name"), target = nameEl.getAttribute("data-text").split("");
     var bar = intro.querySelector(".intro-bar span"), pct = intro.querySelector(".intro-pct"), state = intro.querySelector(".intro-state");
     var pool = "01<>/#%&*+=?ABCDEFX歐陽聖";  // only glyphs the page already loads, so no extra font downloads
@@ -574,22 +567,19 @@
     document.querySelectorAll(".timeline").forEach(function (el) { watch(el, reveal(el)); });
 
     // numbers count up; the chart's values start together with their bars
-    var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (!reduceMotion) {
-      document.querySelectorAll("[data-count]").forEach(function (el) {
-        el.textContent = (0).toFixed((el.getAttribute("data-count").split(".")[1] || "").length) + (el.getAttribute("data-suffix") || "");
-        // start as soon as any part is on screen, so a visitor never sees the placeholder 0
-        if (!el.closest(".chart")) watch(el, function () {
-          // under the opening screen: wait until it has slid away
-          if (document.documentElement.classList.contains("intro-on") && !el.getAttribute("data-delay")) el.setAttribute("data-delay", "2100");
-          countUp(el);
-        }, 1);
-      });
-    }
+    document.querySelectorAll("[data-count]").forEach(function (el) {
+      el.textContent = (0).toFixed((el.getAttribute("data-count").split(".")[1] || "").length) + (el.getAttribute("data-suffix") || "");
+      // start as soon as any part is on screen, so a visitor never sees the placeholder 0
+      if (!el.closest(".chart")) watch(el, function () {
+        // under the opening screen: wait until it has slid away
+        if (document.documentElement.classList.contains("intro-on") && !el.getAttribute("data-delay")) el.setAttribute("data-delay", "2100");
+        countUp(el);
+      }, 1);
+    });
     document.querySelectorAll(".chart").forEach(function (chart) {
       watch(chart, function () {
         chart.classList.add("is-visible");
-        if (!reduceMotion) chart.querySelectorAll("[data-count]").forEach(countUp);
+        chart.querySelectorAll("[data-count]").forEach(countUp);
       });
     });
 

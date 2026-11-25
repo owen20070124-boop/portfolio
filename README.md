@@ -23,4 +23,4 @@
 - **效能與無障礙設計**：
   - 以固定圖層與漸層取代高重繪成本的 `backdrop-filter` / `filter: blur()`，捲動事件採 `requestAnimationFrame` 讀寫分離。
   - `IntersectionObserver` 自動暫停畫面外影片以節省電量，並提供 `WebM` + `MP4` 雙格式跨瀏覽器支援。
-  - 支援鍵盤導覽相簿燈箱（Lightbox）、SVG 圖表語意描述與系統 `prefers-reduced-motion` 無障礙設定。
+  - 支援鍵盤導覽相簿燈箱（Lightbox）與 SVG 圖表語意描述。
