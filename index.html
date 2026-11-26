@@ -5,29 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>歐陽聖｜臺科大資工大二・尋找大學部專題指導教授</title>
   <meta name="description" content="歐陽聖，國立臺灣科技大學資訊工程系二年級。機器人競賽、嵌入式系統與 5G 邊緣運算作品集。">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="zh_TW">
-  <meta property="og:title" content="歐陽聖｜臺科大資工大二・尋找大學部專題指導教授">
-  <meta property="og:description" content="國立臺灣科技大學資訊工程系二年級。全國技能競賽機器人全國第一、IEYI 世界青少年發明展銀牌、2 件專利與 5G 車路協作邊緣運算作品集。">
-  <meta property="og:url" content="https://owen20070124-boop.github.io/portfolio/">
-  <meta property="og:image" content="https://owen20070124-boop.github.io/portfolio/assets/photo-heping.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=13">
   <script>
-    // Apply saved theme immediately; "js" enables scroll animations and "intro-on" plays the opening screen on every load
-    (function () {
-      var root = document.documentElement;
-      try {
-        if (localStorage.getItem("portfolio-theme") === "classic") {
-          root.setAttribute("data-theme", "classic");
-        }
-      } catch (e) {}
-      root.classList.add("js", "intro-on");
-    })();
+    // "js" lets content start hidden for scroll animations; "intro-on" shows the opening screen on every load
+    document.documentElement.classList.add("js", "intro-on");
   </script>
 </head>
 <body>
@@ -43,7 +27,6 @@
     </div>
     <div class="intro-bar"><span></span></div>
     <p class="intro-status"><span class="intro-state">LOADING</span><span class="intro-pct">000%</span></p>
-    <p class="intro-skip">點擊任意處或按任意鍵略過</p>
   </div>
   <ul class="intro-log">
     <li><b>[ OK ]</b> robotics.module</li>
@@ -97,19 +80,13 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="#top"><strong>歐陽聖</strong><span>臺科大資工・大二</span></a>
-    <div class="header-right">
-      <nav class="nav" aria-label="主要導覽">
-        <a href="#projects">作品</a>
-        <a href="#journey">經歷</a>
-        <a href="#awards">獲獎</a>
-        <a href="#news">報導</a>
-        <a href="#contact">聯絡</a>
-      </nav>
-      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="切換為深藍學術配色" title="切換配色主題">
-        <span class="theme-dot" aria-hidden="true"></span>
-        <span class="theme-label">深藍配色</span>
-      </button>
-    </div>
+    <nav class="nav" aria-label="主要導覽">
+      <a href="#projects">作品</a>
+      <a href="#journey">經歷</a>
+      <a href="#awards">獲獎</a>
+      <a href="#news">報導</a>
+      <a href="#contact">聯絡</a>
+    </nav>
   </div>
   <div class="progress" aria-hidden="true"><span></span></div>
 </header>
@@ -132,10 +109,6 @@
         <div class="actions">
           <a class="btn btn-primary" href="#projects">看作品 <span aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href="#contact">聯絡方式</a>
-          <a class="btn btn-ghost" href="https://github.com/owen20070124-boop" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.38-3.88-1.38-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.79 1.06.79 2.14v3.17c0 .31.2.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
-            GitHub
-          </a>
         </div>
       </div>
 
@@ -270,13 +243,139 @@
         </figure>
       </article>
 
+      <!-- OOP 期末專案 -->
+      <article class="project featured puzzle">
+        <div class="project-body">
+          <p class="tags"><span>C++20</span><span>React・TypeScript</span><span>大學・2026</span></p>
+          <h3>電路拼圖解謎遊戲：C++ 解題器與關卡設計器</h3>
+          <p class="result">物件導向程式設計 期末專案・團隊作品</p>
+          <p>把不同形狀、顏色的零件旋轉後放進盤面，讓每一列、每一行的各色格數都符合題目數字。遊戲核心以 C++ 撰寫，分成不依賴網路的規則層與 HTTP 服務層；網頁前端負責拖曳放置、鍵盤操作與動畫，盤面的正式狀態一律由後端判定。</p>
+          <p>解題器以回溯搜尋搭配剪枝（比對各色剩餘格數、略過旋轉後重複的形狀），可即時給出提示、自動放下一個零件；關卡設計器也用它判斷自訂關卡是無解、唯一解或多解。後端附單元測試，API 以 OpenAPI 撰寫規格並用 k6 自動測試。</p>
+          <p class="stack">C++20・CMake・CTest・React・TypeScript・Vite・OpenAPI・k6</p>
+          <p class="role"><strong>團隊</strong>團隊共同開發的課程期末專案。</p>
+        </div>
+        <figure class="chart puzzle-figure">
+          <figcaption>
+            <strong>動手玩玩看：解題器盤面</strong>
+            <span>上方與右側數字是各色需要的格數，達成時會亮起</span>
+          </figcaption>
+          <svg viewBox="0 0 298 288" role="img" aria-labelledby="puzzle-title puzzle-desc">
+            <title id="puzzle-title">解題器求出的盤面範例</title>
+            <desc id="puzzle-desc">5 乘 5 盤面，紫、粉、金三色零件依每列與每行標示的各色格數放好，中間一格為不可放置的障礙格。</desc>
+            <text class="hint ok" data-axis="c" data-i="0" data-k="0" x="54" y="22" fill="#7c3aed">4</text>
+            <text class="hint ok" data-axis="c" data-i="0" data-k="1" x="54" y="38" fill="#db2777">1</text>
+            <text class="hint ok" data-axis="c" data-i="0" data-k="2" x="54" y="54" fill="#f59e0b">0</text>
+            <text class="hint ok" data-axis="c" data-i="1" data-k="0" x="94" y="22" fill="#7c3aed">1</text>
+            <text class="hint ok" data-axis="c" data-i="1" data-k="1" x="94" y="38" fill="#db2777">2</text>
+            <text class="hint ok" data-axis="c" data-i="1" data-k="2" x="94" y="54" fill="#f59e0b">0</text>
+            <text class="hint ok" data-axis="c" data-i="2" data-k="0" x="134" y="22" fill="#7c3aed">0</text>
+            <text class="hint ok" data-axis="c" data-i="2" data-k="1" x="134" y="38" fill="#db2777">2</text>
+            <text class="hint ok" data-axis="c" data-i="2" data-k="2" x="134" y="54" fill="#f59e0b">0</text>
+            <text class="hint ok" data-axis="c" data-i="3" data-k="0" x="174" y="22" fill="#7c3aed">0</text>
+            <text class="hint ok" data-axis="c" data-i="3" data-k="1" x="174" y="38" fill="#db2777">1</text>
+            <text class="hint ok" data-axis="c" data-i="3" data-k="2" x="174" y="54" fill="#f59e0b">2</text>
+            <text class="hint ok" data-axis="c" data-i="4" data-k="0" x="214" y="22" fill="#7c3aed">0</text>
+            <text class="hint ok" data-axis="c" data-i="4" data-k="1" x="214" y="38" fill="#db2777">1</text>
+            <text class="hint ok" data-axis="c" data-i="4" data-k="2" x="214" y="54" fill="#f59e0b">3</text>
+            <text class="hint ok" data-axis="r" data-i="0" data-k="0" x="248" y="98" fill="#7c3aed">1</text>
+            <text class="hint ok" data-axis="r" data-i="0" data-k="1" x="264" y="98" fill="#db2777">3</text>
+            <text class="hint ok" data-axis="r" data-i="0" data-k="2" x="280" y="98" fill="#f59e0b">0</text>
+            <text class="hint ok" data-axis="r" data-i="1" data-k="0" x="248" y="138" fill="#7c3aed">2</text>
+            <text class="hint ok" data-axis="r" data-i="1" data-k="1" x="264" y="138" fill="#db2777">0</text>
+            <text class="hint ok" data-axis="r" data-i="1" data-k="2" x="280" y="138" fill="#f59e0b">1</text>
+            <text class="hint ok" data-axis="r" data-i="2" data-k="0" x="248" y="178" fill="#7c3aed">1</text>
+            <text class="hint ok" data-axis="r" data-i="2" data-k="1" x="264" y="178" fill="#db2777">0</text>
+            <text class="hint ok" data-axis="r" data-i="2" data-k="2" x="280" y="178" fill="#f59e0b">2</text>
+            <text class="hint ok" data-axis="r" data-i="3" data-k="0" x="248" y="218" fill="#7c3aed">1</text>
+            <text class="hint ok" data-axis="r" data-i="3" data-k="1" x="264" y="218" fill="#db2777">1</text>
+            <text class="hint ok" data-axis="r" data-i="3" data-k="2" x="280" y="218" fill="#f59e0b">2</text>
+            <text class="hint ok" data-axis="r" data-i="4" data-k="0" x="248" y="258" fill="#7c3aed">0</text>
+            <text class="hint ok" data-axis="r" data-i="4" data-k="1" x="264" y="258" fill="#db2777">3</text>
+            <text class="hint ok" data-axis="r" data-i="4" data-k="2" x="280" y="258" fill="#f59e0b">0</text>
+            <rect class="slot" data-r="0" data-c="0" x="35.5" y="75.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="0" data-c="1" x="75.5" y="75.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="0" data-c="2" x="115.5" y="75.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="0" data-c="3" x="155.5" y="75.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="0" data-c="4" x="195.5" y="75.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="1" data-c="0" x="35.5" y="115.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="1" data-c="1" x="75.5" y="115.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="1" data-c="2" x="115.5" y="115.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="1" data-c="3" x="155.5" y="115.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="1" data-c="4" x="195.5" y="115.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="2" data-c="0" x="35.5" y="155.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="2" data-c="1" x="75.5" y="155.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="2" data-c="2" x="115.5" y="155.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="2" data-c="3" x="155.5" y="155.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="2" data-c="4" x="195.5" y="155.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="3" data-c="0" x="35.5" y="195.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="3" data-c="1" x="75.5" y="195.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="3" data-c="2" x="115.5" y="195.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="3" data-c="3" x="155.5" y="195.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="3" data-c="4" x="195.5" y="195.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="4" data-c="0" x="35.5" y="235.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="4" data-c="1" x="75.5" y="235.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="4" data-c="2" x="115.5" y="235.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="4" data-c="3" x="155.5" y="235.5" width="37" height="37" rx="6"/>
+            <rect class="slot" data-r="4" data-c="4" x="195.5" y="235.5" width="37" height="37" rx="6"/>
+            <rect class="blocked" x="115.5" y="155.5" width="37" height="37" rx="6"/>
+            <path class="blocked-x" d="M126.5 166.5 L141.5 181.5 M141.5 166.5 L126.5 181.5"/>
+            <g class="piece" data-id="0" role="button" tabindex="0" aria-label="拿起紫色零件" fill="#7c3aed" style="transition-delay:0.25s">
+              <rect x="35.5" y="75.5" width="37" height="37" rx="6"/>
+              <rect x="35.5" y="106.5" width="37" height="15"/>
+              <rect x="35.5" y="115.5" width="37" height="37" rx="6"/>
+              <rect x="66.5" y="115.5" width="15" height="37"/>
+              <rect x="75.5" y="115.5" width="37" height="37" rx="6"/>
+            </g>
+            <g class="piece" data-id="1" role="button" tabindex="0" aria-label="拿起粉色零件" fill="#db2777" style="transition-delay:0.41s">
+              <rect x="115.5" y="75.5" width="37" height="37" rx="6"/>
+              <rect x="146.5" y="75.5" width="15" height="37"/>
+              <rect x="155.5" y="75.5" width="37" height="37" rx="6"/>
+              <rect x="186.5" y="75.5" width="15" height="37"/>
+              <rect x="195.5" y="75.5" width="37" height="37" rx="6"/>
+            </g>
+            <g class="piece" data-id="2" role="button" tabindex="0" aria-label="拿起紫色零件" fill="#7c3aed" style="transition-delay:0.57s">
+              <rect x="35.5" y="155.5" width="37" height="37" rx="6"/>
+              <rect x="35.5" y="186.5" width="37" height="15"/>
+              <rect x="35.5" y="195.5" width="37" height="37" rx="6"/>
+            </g>
+            <g class="piece" data-id="3" role="button" tabindex="0" aria-label="拿起金色零件" fill="#f59e0b" style="transition-delay:0.73s">
+              <rect x="195.5" y="115.5" width="37" height="37" rx="6"/>
+            </g>
+            <g class="piece" data-id="4" role="button" tabindex="0" aria-label="拿起金色零件" fill="#f59e0b" style="transition-delay:0.89s">
+              <rect x="155.5" y="155.5" width="37" height="37" rx="6"/>
+              <rect x="186.5" y="155.5" width="15" height="37"/>
+              <rect x="155.5" y="186.5" width="37" height="15"/>
+              <rect x="186.5" y="186.5" width="15" height="15"/>
+              <rect x="195.5" y="155.5" width="37" height="37" rx="6"/>
+              <rect x="195.5" y="186.5" width="37" height="15"/>
+              <rect x="155.5" y="195.5" width="37" height="37" rx="6"/>
+              <rect x="186.5" y="195.5" width="15" height="37"/>
+              <rect x="195.5" y="195.5" width="37" height="37" rx="6"/>
+            </g>
+            <g class="piece" data-id="5" role="button" tabindex="0" aria-label="拿起粉色零件" fill="#db2777" style="transition-delay:1.05s">
+              <rect x="75.5" y="195.5" width="37" height="37" rx="6"/>
+              <rect x="75.5" y="226.5" width="37" height="15"/>
+              <rect x="35.5" y="235.5" width="37" height="37" rx="6"/>
+              <rect x="66.5" y="235.5" width="15" height="37"/>
+              <rect x="75.5" y="235.5" width="37" height="37" rx="6"/>
+              <rect x="106.5" y="235.5" width="15" height="37"/>
+              <rect x="115.5" y="235.5" width="37" height="37" rx="6"/>
+            </g>
+          </svg>
+          <div class="puzzle-controls">
+            <button type="button" class="pz-btn pz-primary" data-act="solve">▶ 自動解題</button>
+            <button type="button" class="pz-btn" data-act="next">放下一個</button>
+            <button type="button" class="pz-btn" data-act="clear">清空</button>
+          </div>
+          <p class="puzzle-status" aria-live="polite">點零件可以拿起，點虛線框放回去；或按「自動解題」看解題器怎麼找答案。</p>
+          <p class="chart-note">解題器以回溯搜尋：放不下或超過格數就退回上一步換位置。關卡設計器存檔前也會請它數解，數到 2 組就停，確認自訂關卡恰好只有一組解。</p>
+        </figure>
+      </article>
+
       <div class="project-grid">
         <!-- 藥盒 -->
         <article class="project card">
-          <video class="clip" poster="assets/pillbox-clip.jpg" autoplay muted loop playsinline aria-label="以 RFID 磁扣感應後，智慧藥盒出藥口送出藥物的影片">
-            <source src="assets/pillbox.webm" type="video/webm">
-            <source src="assets/pillbox.mp4" type="video/mp4">
-          </video>
+          <video class="clip" src="assets/pillbox.webm" poster="assets/pillbox-clip.jpg" autoplay muted loop playsinline aria-label="以 RFID 磁扣感應後，智慧藥盒出藥口送出藥物的影片"></video>
           <div class="card-body">
             <p class="tags"><span>ESP32</span><span>LINE Bot</span><span>2025</span></p>
             <h3>多功能智慧藥盒</h3>
@@ -288,10 +387,7 @@
 
         <!-- 機器人 -->
         <article class="project card">
-          <video class="clip" poster="assets/robot-clip.jpg" autoplay muted loop playsinline aria-label="競賽機器人在迷宮場地中自主移動的影片">
-            <source src="assets/robot.webm" type="video/webm">
-            <source src="assets/robot.mp4" type="video/mp4">
-          </video>
+          <video class="clip" src="assets/robot.webm" poster="assets/robot-clip.jpg" autoplay muted loop playsinline aria-label="競賽機器人在迷宮場地中自主移動的影片"></video>
           <div class="card-body">
             <p class="tags"><span>myRIO</span><span>LabVIEW</span><span>2024</span></p>
             <h3>競賽機器人</h3>
@@ -383,19 +479,19 @@
         <span class="range">新聞與影片</span>
       </div>
       <div class="news-grid">
-        <a class="news" href="https://www.youtube.com/watch?v=LtnADWoHQ9M" target="_blank" rel="noopener noreferrer">
+        <a class="news" href="https://www.youtube.com/watch?v=LtnADWoHQ9M" target="_blank" rel="noopener">
           <span class="news-meta"><span class="news-src">中嘉新聞・影片</span><span class="news-date">2024.08</span></span>
           <strong>基隆商工雙科聯手 勇奪全國技能競賽機器人職種金牌</strong>
           <span class="news-note">第 54 屆全國技能競賽機器人職類全國第一的報導。</span>
           <span class="news-go">觀看影片 <span aria-hidden="true">→</span></span>
         </a>
-        <a class="news" href="https://news.ltn.com.tw/news/life/breakingnews/4636032" target="_blank" rel="noopener noreferrer">
+        <a class="news" href="https://news.ltn.com.tw/news/life/breakingnews/4636032" target="_blank" rel="noopener">
           <span class="news-meta"><span class="news-src">自由時報</span><span class="news-date">2024.04</span></span>
           <strong>北區技能競賽 基隆商工學生晉級全國賽</strong>
           <span class="news-note">第 54 屆北區分區賽獲第二名，報導中介紹機器人的迷宮、影像辨識與夾取任務。</span>
           <span class="news-go">閱讀報導 <span aria-hidden="true">→</span></span>
         </a>
-        <a class="news" href="https://www.youtube.com/watch?v=_kHR5J7ZXjk" target="_blank" rel="noopener noreferrer">
+        <a class="news" href="https://www.youtube.com/watch?v=_kHR5J7ZXjk" target="_blank" rel="noopener">
           <span class="news-meta"><span class="news-src">公民記者作品・影片</span><span class="news-date">2024.05</span></span>
           <strong>和平島軍事雷達站變身自然減碳餐廳</strong>
           <span class="news-note">完成媒體識讀培力課程後，以公民記者身分為家鄉和平島製作的新聞。</span>
@@ -474,13 +570,7 @@
     <div class="wrap contact-inner">
       <h2>聯絡</h2>
       <p>如果老師的實驗室有適合大學部專題的機會，很希望能當面向您請教。</p>
-      <div class="contact-links">
-        <a class="email" href="mailto:B11430237@mail.ntust.edu.tw">B11430237@mail.ntust.edu.tw</a>
-        <a class="contact-gh" href="https://github.com/owen20070124-boop" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.38-3.88-1.38-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.12 3.06.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.27 5.69.42.36.79 1.06.79 2.14v3.17c0 .31.2.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
-          github.com/owen20070124-boop
-        </a>
-      </div>
+      <a class="email" href="mailto:B11430237@mail.ntust.edu.tw">B11430237@mail.ntust.edu.tw</a>
     </div>
   </section>
 
@@ -495,26 +585,6 @@
 </a>
 
 <script>
-  // Theme switcher: toggles between default glass gradient and classic academic navy.
-  (function () {
-    var btn = document.getElementById("theme-toggle");
-    if (!btn) return;
-    var label = btn.querySelector(".theme-label");
-    function sync() {
-      var classic = document.documentElement.getAttribute("data-theme") === "classic";
-      label.textContent = classic ? "漸層配色" : "深藍配色";
-      btn.setAttribute("aria-label", classic ? "切換為紫粉漸層配色" : "切換為深藍學術配色");
-    }
-    sync();
-    btn.addEventListener("click", function () {
-      var nextClassic = document.documentElement.getAttribute("data-theme") !== "classic";
-      if (nextClassic) document.documentElement.setAttribute("data-theme", "classic");
-      else document.documentElement.removeAttribute("data-theme");
-      try { localStorage.setItem("portfolio-theme", nextClassic ? "classic" : "glass"); } catch (e) {}
-      sync();
-    });
-  })();
-
   // Clips autoplay muted and loop; pause them while off screen to save battery.
   (function () {
     var clips = document.querySelectorAll("video.clip");
@@ -728,6 +798,183 @@
         if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
         else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
       }
+    });
+  })();
+
+  // Circuit-puzzle card: pick pieces up and put them back, place the next one, or watch the
+  // solver search, including a rejected try (too many cells) that it backs out of.
+  (function () {
+    var fig = document.querySelector(".puzzle-figure");
+    if (!fig) return;
+    var svg = fig.querySelector("svg"), statusEl = fig.querySelector(".puzzle-status");
+    var CELL = 40, GAP = 3, X0 = 34, Y0 = 74, SVGNS = "http://www.w3.org/2000/svg";
+    var NAMES = ["紫色", "粉色", "金色"];
+    // same pieces, in the same order, as the <g class="piece"> elements in the SVG
+    var pieces = [
+      { color: 0, cells: [[0, 0], [1, 0], [1, 1]] },
+      { color: 1, cells: [[0, 2], [0, 3], [0, 4]] },
+      { color: 0, cells: [[2, 0], [3, 0]] },
+      { color: 2, cells: [[1, 4]] },
+      { color: 2, cells: [[2, 3], [2, 4], [3, 3], [3, 4]] },
+      { color: 1, cells: [[3, 1], [4, 0], [4, 1], [4, 2]] }
+    ];
+    // solver order; two steps first try a spot that breaks a hint, then back out
+    var plan = [
+      { id: 1 },
+      { id: 0, tryCells: [[0, 1], [1, 1], [1, 2]], why: "第 2 行紫色只能有 1 格" },
+      { id: 2 },
+      { id: 4, tryCells: [[3, 3], [3, 4], [4, 3], [4, 4]], why: "第 5 列不能有金色" },
+      { id: 3 },
+      { id: 5 }
+    ];
+    var groups = svg.querySelectorAll(".piece"), hints = svg.querySelectorAll(".hint"), slots = svg.querySelectorAll(".slot");
+    var buttons = fig.querySelectorAll(".pz-btn");
+    var placed = pieces.map(function () { return true; });
+    var busy = false, primed = false;
+
+    function emptyCounts() {
+      var m = []; for (var i = 0; i < 5; i++) m.push([0, 0, 0]); return m;
+    }
+    function countsWith(extra) {
+      var cnt = { r: emptyCounts(), c: emptyCounts() };
+      function addCells(color, cells) { cells.forEach(function (rc) { cnt.r[rc[0]][color]++; cnt.c[rc[1]][color]++; }); }
+      pieces.forEach(function (p, i) { if (placed[i]) addCells(p.color, p.cells); });
+      if (extra) addCells(extra.color, extra.cells);
+      return cnt;
+    }
+    var target = { r: emptyCounts(), c: emptyCounts() };
+    pieces.forEach(function (p) { p.cells.forEach(function (rc) { target.r[rc[0]][p.color]++; target.c[rc[1]][p.color]++; }); });
+
+    function paintHints(extra) {
+      var cnt = countsWith(extra);
+      hints.forEach(function (t) {
+        var a = t.getAttribute("data-axis"), i = +t.getAttribute("data-i"), k = +t.getAttribute("data-k");
+        var have = cnt[a][i][k], need = target[a][i][k];
+        t.classList.toggle("ok", have === need);
+        t.classList.toggle("over", have > need);
+      });
+    }
+    function prime() {  // drop the staggered fade-in delays once the visitor starts playing
+      if (primed) return;
+      primed = true;
+      groups.forEach(function (g) { g.style.transitionDelay = "0s"; });
+    }
+    function setPlaced(i, on) {
+      placed[i] = on;
+      groups[i].classList.toggle("out", !on);
+      groups[i].setAttribute("aria-hidden", on ? "false" : "true");
+      groups[i].setAttribute("tabindex", on ? "0" : "-1");
+      // show where a lifted piece goes: its empty cells get a dashed outline in its colour
+      pieces[i].cells.forEach(function (rc) {
+        var slot = svg.querySelector('.slot[data-r="' + rc[0] + '"][data-c="' + rc[1] + '"]');
+        slot.classList.toggle("can-place", !on);
+        slot.style.stroke = on ? "" : ["#7c3aed", "#db2777", "#f59e0b"][pieces[i].color];
+      });
+    }
+    function say(text) { statusEl.textContent = text; }
+    function report() {
+      var n = placed.filter(Boolean).length;
+      if (n === pieces.length) {
+        say("完成！每一列、每一行的各色格數都對上了 ✓");
+        svg.classList.remove("solved");
+        void svg.getBoundingClientRect();  // restart the celebration animation
+        svg.classList.add("solved");
+      } else {
+        say("已放 " + n + " / " + pieces.length + " 個零件");
+      }
+    }
+    function setBusy(on) {
+      busy = on;
+      buttons.forEach(function (b) { b.disabled = on; });
+      fig.classList.toggle("is-busy", on);
+    }
+    function wait(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+    function ghost(cells) {
+      var g = document.createElementNS(SVGNS, "g");
+      g.setAttribute("class", "ghost");
+      cells.forEach(function (rc) {
+        var r = document.createElementNS(SVGNS, "rect");
+        r.setAttribute("x", X0 + rc[1] * CELL + GAP / 2);
+        r.setAttribute("y", Y0 + rc[0] * CELL + GAP / 2);
+        r.setAttribute("width", CELL - GAP);
+        r.setAttribute("height", CELL - GAP);
+        r.setAttribute("rx", 6);
+        g.appendChild(r);
+      });
+      svg.appendChild(g);
+      return g;
+    }
+    function clearAll() {
+      pieces.forEach(function (p, i) { setPlaced(i, false); });
+      svg.classList.remove("solved");
+      paintHints();
+    }
+    function placeNext() {
+      for (var s = 0; s < plan.length; s++) {
+        if (!placed[plan[s].id]) { setPlaced(plan[s].id, true); paintHints(); report(); return; }
+      }
+      report();
+    }
+    async function autoSolve() {
+      prime();
+      setBusy(true);
+      clearAll();
+      say("解題器開始搜尋…");
+      await wait(600);
+      for (var s = 0; s < plan.length; s++) {
+        var step = plan[s], p = pieces[step.id];
+        if (step.tryCells) {
+          var g = ghost(step.tryCells);
+          paintHints({ color: p.color, cells: step.tryCells });
+          say("嘗試把" + NAMES[p.color] + "零件放這裡 → " + step.why + "，退回換位置");
+          await wait(1300);
+          g.remove();
+          paintHints();
+          await wait(250);
+        }
+        setPlaced(step.id, true);
+        paintHints();
+        say("放入第 " + (s + 1) + " 個零件");
+        await wait(560);
+      }
+      report();
+      setBusy(false);
+    }
+
+    fig.addEventListener("click", function (e) {
+      var btn = e.target.closest(".pz-btn");
+      if (btn) {
+        if (busy) return;
+        prime();
+        var act = btn.getAttribute("data-act");
+        if (act === "solve") autoSolve();
+        else if (act === "next") placeNext();
+        else if (act === "clear") { clearAll(); say("盤面已清空，按「放下一個」或點虛線框把零件放回去"); }
+        return;
+      }
+      if (busy) return;
+      var piece = e.target.closest(".piece");
+      if (piece && !piece.classList.contains("out")) {
+        prime();
+        setPlaced(+piece.getAttribute("data-id"), false);
+        paintHints();
+        say("拿起了" + NAMES[pieces[+piece.getAttribute("data-id")].color] + "零件，點虛線框可以放回去");
+        return;
+      }
+      var slot = e.target.closest(".slot.can-place");
+      if (slot) {
+        var r = +slot.getAttribute("data-r"), c = +slot.getAttribute("data-c");
+        pieces.forEach(function (p, i) {
+          if (!placed[i] && p.cells.some(function (rc) { return rc[0] === r && rc[1] === c; })) setPlaced(i, true);
+        });
+        paintHints();
+        report();
+      }
+    });
+    // keyboard: Enter / Space on a focused piece lifts it
+    svg.addEventListener("keydown", function (e) {
+      var piece = e.target.closest && e.target.closest(".piece");
+      if (piece && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); piece.dispatchEvent(new MouseEvent("click", { bubbles: true })); }
     });
   })();
 </script>
